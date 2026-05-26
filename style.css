@@ -1,0 +1,51 @@
+
+.game-container { max-width: 600px; margin: 40px auto; padding: 20px; background: #16213e; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+.image-wrapper { height: 350px; display: flex; align-items: center; justify-content: center; margin: 20px 0; }
+img { max-width: 100%; max-height: 100%; object-fit: contain; border: 4px solid #e94560; border-radius: 10px; }
+button { padding: 12px 25px; margin: 5px; cursor: pointer; background: #e94560; color: white; border: none; border-radius: 8px; font-weight: bold; }
+button:hover { background: #ff5e78; }
+.round-btn { background: #0f3460; border: 2px solid #e94560; }
+/* غير هذا السطر في ملف style.css */
+body { 
+    background: url('https://i.pinimg.com/1200x/47/76/dc/4776dc2f8b35b18411437b9262b6746f.jpg') no-repeat center center fixed; 
+    background-size: cover; 
+    color: #fff; 
+    background-color: #1a1a2e; color: #fff; font-family: 'Segoe UI', sans-serif; text-align: center; }
+.game-container { max-width: 600px; margin: 40px auto; padding: 20px; background: #16213e; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+.image-wrapper { height: 350px; display: flex; align-items: center; justify-content: center; margin: 20px 0; }
+img { max-width: 100%; max-height: 100%; object-fit: contain; border: 4px solid #e94560; border-radius: 10px; }
+button { padding: 12px 25px; margin: 5px; cursor: pointer; background: #e94560; color: white; border: none; border-radius: 8px; font-weight: bold; }
+button:hover { background: #ff5e78; }
+.round-btn { background: #0f3460; border: 2px solid #e94560;
+}
+div {
+    text-align: center;}
+    /* تنسيق القائمة الجانبية */
+.sidebar {
+    width: 200px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 15px;
+    font-size: 14px;
+    border-right: 2px solid #deff9a;
+}
+
+/* تنسيق الفوتر */
+.footer-info {
+    margin-top: 20px;
+    text-align: center;
+    border-top: 1px solid #334155;
+    padding-top: 15px;
+}
+
+.instagram-btn {
+    display: inline-block;
+    margin-top: 10px;
+    color: #e1306c;
+    text-decoration: none;
+    font-weight: bold;
+}
+.main-wrapper {
+    display: flex;
+    gap: 20px;
+}

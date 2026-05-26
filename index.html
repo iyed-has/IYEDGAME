@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>لعبة التخمين</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1 id="round-title">جولة: لاعبي كرة القدم</h1>
+        
+        
+        <div class="image-wrapper">
+            <img id="game-img" src="" alt="صورة التحدي">
+        </div>
+        
+        <div class="controls">
+    <button onclick="nextItem()">التالي (صورة عشوائية)</button>
+   
+</div>
+
+        <div id="round-transition" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.9); z-index:100; align-items:center; justify-content:center; color:white; font-size:40px;">
+    <h2 id="transition-text">الجولة الثانية</h2>
+</div>
+<div class="score-board">
+    <p>النقاط: <span id="score">0</span></p>
+    <button onclick="addPoint()" style="background: green;">إضافة نقطة (+)</button>
+    <button onclick="minusPoint()" style="background: red;">نقص نقطة (-)</button>
+</div>
+<div id="game-content">
+    </div>
+
+<div id="game-over" style="display:none;">
+    <h1>انتهت اللعبة!</h1>
+    <p id="final-score-text">مجموع نقاطك النهائية: 0</p>
+    <button onclick="restartGame()">إعادة اللعب</button>
+</div>
+<div class="sidebar">
+    <h3>قوانين اللعبة</h3>
+    <ul>
+        <li>لا يُسمح بتكرار الأسئلة.</li>
+        <li>الإجابة ثابتة لكل صورة.</li>
+        <li>العب بروح رياضية!</li>
+    </ul>
+</div>
+
+<div class="footer-info">
+    <p>صُممت بواسطة: <strong>IYED</strong></p>
+    <a href="https://www.instagram.com/iyed7o/" target="_blank" class="instagram-btn">
+        <i class="fa-brands fa-instagram"></i> تابعني على إنستجرام
+    </a>
+</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
